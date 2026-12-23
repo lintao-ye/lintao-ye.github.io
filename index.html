@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Lintao Ye, Associate Professor at HUST, works on control, reinforcement learning, and optimization for large-scale dynamical systems.">
-  <title>Lintao Ye | HUST</title>
+  <title>Lintao Ye - HUST</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/blank-tab.png">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/theme.js"></script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="index.html">Lintao Ye</a>
       <div class="header-links">
         <nav aria-label="Main navigation">
           <a href="index.html" aria-current="page">Home</a>
@@ -21,7 +21,13 @@
           <a href="service.html">Service</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Use dark theme" aria-pressed="false" hidden>
-          <span class="theme-icon" aria-hidden="true"></span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="moon" d="M20.9 13.8A9.2 9.2 0 0 1 10.2 3.1a9.2 9.2 0 1 0 10.7 10.7Z"/>
+            <g class="sun">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+            </g>
+          </svg>
         </button>
       </div>
     </div>
@@ -29,11 +35,26 @@
   <main id="main">
     <section class="hero" aria-labelledby="appointment">
       <div class="wrap hero-grid">
-        <div>
-          <h1 class="affiliation" id="appointment">Associate Professor, School of Artificial Intelligence and Automation<br>Huazhong University of Science and Technology (HUST)</h1>
+        <div class="profile">
+          <h1 id="appointment">Lintao Ye</h1>
+          <p class="affiliation">
+            <span class="role">Associate Professor,</span> School of Artificial Intelligence and Automation
+            <span class="university">Huazhong University of Science and Technology (HUST)</span>
+          </p>
           <div class="actions">
-            <a class="button primary" href="mailto:yelintao93@hust.edu.cn">Email</a>
-            <a class="button" href="https://scholar.google.com/citations?hl=en&amp;user=UdXg6WUAAAAJ">Google Scholar</a>
+            <a class="button primary" href="mailto:yelintao93@hust.edu.cn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                <path d="m3.5 6 7.3 5.7a2 2 0 0 0 2.4 0L20.5 6"/>
+              </svg>
+              Email
+            </a>
+            <a class="button" href="https://scholar.google.com/citations?hl=en&amp;user=UdXg6WUAAAAJ">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m1.5 9 10.5-5 10.5 5L12 14zM5.5 11v5.5Q12 21.5 18.5 16.5V11M22.5 9v7"/>
+              </svg>
+              Google Scholar
+            </a>
           </div>
         </div>
         <figure class="portrait"><img src="assets/lintao-ye.jpg" alt="Portrait of Lintao Ye" width="1024" height="1536" fetchpriority="high"></figure>
@@ -89,7 +110,7 @@
           </li>
           <li>
             <time datetime="2025-12">Dec 2025</time>
-            <span class="news-category">Award</span>
+            <span class="news-category award">Award</span>
             <p><a href="https://ieeexplore.ieee.org/abstract/document/11312355">Learning Stabilizing Policies Using an Unstable Subspace Representation</a>, with Leonardo F. Toso and James Anderson, received the <strong>CDC 2025 Outstanding Paper Award</strong>.</p>
           </li>
         </ul>
@@ -148,7 +169,7 @@
       <section class="section" id="publications">
         <div class="section-head">
           <h2>Selected Publications</h2>
-          <a href="publications.html">Publication archive</a>
+          <a href="publications.html">Publication archive<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
         <!-- SELECTED_PUBLICATIONS -->
         <ul class="papers">
@@ -196,11 +217,23 @@
       <section class="section" id="contact">
         <div class="section-head"><h2>Contact</h2></div>
         <address>
-          School of Artificial Intelligence and Automation<br>
-          Huazhong University of Science and Technology<br>
-          Wuhan, China<br>
-          yelintao93AThustDOTeduDOTcn<br>
-          yelintao2015ATgmailDOTcom
+          <div>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.6"/>
+            </svg>
+            <span>School of Artificial Intelligence and Automation<br>
+              Huazhong University of Science and Technology<br>
+              Wuhan, China</span>
+          </div>
+          <div>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+              <path d="m3.5 6 7.3 5.7a2 2 0 0 0 2.4 0L20.5 6"/>
+            </svg>
+            <span>yelintao93AThustDOTeduDOTcn<br>
+              yelintao2015ATgmailDOTcom</span>
+          </div>
         </address>
       </section>
     </div>
